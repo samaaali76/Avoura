@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-labelledby="title">
+  <title id="title">AVORA product image unavailable</title>
+  <rect width="800" height="900" fill="#e8e9e2"/>
+  <circle cx="400" cy="380" r="205" fill="#d8c8b5"/>
+  <path d="M235 435c58-108 123-161 192-161 65 0 111 38 139 112-55 89-119 134-193 134-51 0-97-28-138-85Z" fill="#b6bba7"/>
+  <path d="M289 439c38-42 78-65 120-65 40 0 74 18 103 54-37 44-77 67-121 67-40 0-73-19-102-56Z" fill="#f3f0e9"/>
+  <text x="400" y="710" text-anchor="middle" fill="#29372e" font-family="Georgia,serif" font-size="46" letter-spacing="11">AVORA</text>
+  <text x="400" y="751" text-anchor="middle" fill="#687368" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">DISCOVER MORE. LIVE BETTER.</text>
+</svg>
